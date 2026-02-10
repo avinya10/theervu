@@ -1,0 +1,28 @@
+.staff-dashboard-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.staff-dashboard-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.staff-profile-btn,
+.staff-logout-btn {
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.staff-profile-btn {
+  background: #eef2ff;
+}
+
+.staff-logout-btn {
+  background: #fee2e2;
+  color: #991b1b;
+}

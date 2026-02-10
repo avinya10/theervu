@@ -1,0 +1,17 @@
+.layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f3f4f6;
+}
+
+.layout-content {
+  display: flex;
+  flex: 1;
+}
+
+.layout-main {
+  flex: 1;
+  overflow-y: auto;
+  min-height: calc(100vh - 73px);
+}

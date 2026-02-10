@@ -1,0 +1,33 @@
+.status-badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 1rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.status-pending {
+  background-color: #fbbf24;
+  color: #78350f;
+}
+
+.status-in-progress {
+  background-color: #3b82f6;
+  color: #1e3a8a;
+}
+
+.status-awaiting {
+  background-color: #fcd34d;
+  color: #713f12;
+}
+
+.status-resolved {
+  background-color: #10b981;
+  color: #064e3b;
+}
+
+.status-closed {
+  background-color: #6b7280;
+  color: #ffffff;
+}
